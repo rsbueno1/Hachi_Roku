@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "EQX3Mz9SN+k=",
+  "success": true,
+  "projectFilePath": "C:\\xampp\\htdocs\\hachi_roku\\HachiRoku.SeleniumTests\\HachiRoku.SeleniumTests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rsbue\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\microsoft.applicationinsights\\2.23.0\\microsoft.applicationinsights.2.23.0.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\microsoft.codecoverage\\18.12.0\\microsoft.codecoverage.18.12.0.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\microsoft.extensions.dependencymodel\\8.0.2\\microsoft.extensions.dependencymodel.8.0.2.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\microsoft.net.test.sdk\\18.12.0\\microsoft.net.test.sdk.18.12.0.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\microsoft.testing.extensions.telemetry\\2.4.1\\microsoft.testing.extensions.telemetry.2.4.1.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\microsoft.testing.extensions.trxreport.abstractions\\2.4.1\\microsoft.testing.extensions.trxreport.abstractions.2.4.1.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\microsoft.testing.extensions.vstestbridge\\2.4.1\\microsoft.testing.extensions.vstestbridge.2.4.1.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\microsoft.testing.platform\\2.4.1\\microsoft.testing.platform.2.4.1.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\microsoft.testing.platform.msbuild\\2.4.1\\microsoft.testing.platform.msbuild.2.4.1.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\microsoft.testplatform.adapterutilities\\18.10.1\\microsoft.testplatform.adapterutilities.18.10.1.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\microsoft.testplatform.objectmodel\\18.12.0\\microsoft.testplatform.objectmodel.18.12.0.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\microsoft.testplatform.testhost\\18.12.0\\microsoft.testplatform.testhost.18.12.0.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\nunit\\5.0.0\\nunit.5.0.0.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\nunit.analyzers\\4.7.0\\nunit.analyzers.4.7.0.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\nunit3testadapter\\6.3.1\\nunit3testadapter.6.3.1.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\selenium.support\\4.54.0\\selenium.support.4.54.0.nupkg.sha512",
+    "C:\\Users\\rsbue\\.nuget\\packages\\selenium.webdriver\\4.54.0\\selenium.webdriver.4.54.0.nupkg.sha512"
+  ],
+  "logs": []
+}
